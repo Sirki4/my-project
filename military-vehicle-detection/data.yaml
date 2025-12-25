@@ -1,0 +1,7 @@
+names:
+  0: military_vehicle
+nc: 1
+path: c:\Users\Sirki\Desktop\MSAI CP\military-vehicle-detection
+test: test/images
+train: train/images
+val: valid/images
